@@ -1,0 +1,6 @@
+{
+  "name": "SkillSaboot",
+  "description": "Evidence-first resume screening, deterministic skill ranking, link verification, question rounds, and HR-approved candidate outreach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
